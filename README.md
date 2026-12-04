@@ -26,4 +26,4 @@ https://github.com/MAbdurahman/js-marquee-slider-pausable.git
 
 ### [Live preview](https://js-marquee-slider-pausable.netlify.app/)
 
-<img width="800" height="376" alt="js-marquee-slider-pausable" src="https://github.com/user-attachments/assets/1de945f6-bb12-43b1-8e7a-7ce7de4c49c3" />
+<img width="800" height="376" alt="js-marquee-slider-pausable" src="https://github.com/user-attachments/assets/b0d8a58e-9d76-4af0-acb1-1cc3a21d5a2a" />
