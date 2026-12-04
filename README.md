@@ -1,5 +1,5 @@
-# js-landing-page-gfg
-#### <p>A responsive, pause ability marquee slider built with HTML5, CSS3 with Grid/Flexbox layout, and vanilla JavaScript.</p>
+# js-marquee-slider-pausable
+#### <p>A responsive, pause ability marquee slider built with HTML5, CSS3 with Grid/Flexbox layout, and vanilla JavaScript. A dependency-free, accessible infinite logo marquee that pauses on hover and keyboard focus.</p>
 
 ## Features
 - [x] Responsive design for various screen sizes
@@ -22,3 +22,8 @@ https://github.com/MAbdurahman/js-marquee-slider-pausable.git
 
 ```
 <p>Then, in the browser open the index.html file</p>
+
+
+### [Live preview](https://js-marquee-slider-pausable.netlify.app/)
+
+<img width="800" height="376" alt="js-marquee-slider-pausable" src="https://github.com/user-attachments/assets/1de945f6-bb12-43b1-8e7a-7ce7de4c49c3" />
